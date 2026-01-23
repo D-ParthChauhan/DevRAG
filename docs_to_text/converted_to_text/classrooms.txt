@@ -1,0 +1,59 @@
+## IITB Class Rooms Information under the Academic Section
+
+|   Sr. No | Room No   |   Capacity | Venue                                            |
+|----------|-----------|------------|--------------------------------------------------|
+|        1 | LA001     |        350 | Between HSS &Chemical Engg. Dept. along Corridor |
+|        2 | LA002     |        350 | Between HSS &Chemical Engg. Dept. along Corridor |
+|        3 | LA201     |        350 | Between HSS &Chemical Engg. Dept. along Corridor |
+|        4 | LA202     |        350 | Between HSS &Chemical Engg. Dept. along Corridor |
+|        5 | LH 101    |        240 | Between Physics &MEMSDept. along Corridor        |
+|        6 | LH 102    |        240 | Between Physics &MEMSDept. along Corridor        |
+|        7 | LH 301    |        240 | Between Physics &MEMSDept. along Corridor        |
+|        8 | LH 302    |        240 | Between Physics &MEMSDept. along Corridor        |
+|        9 | LC 001    |        150 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       10 | LC 002    |        150 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       11 | LC 101    |        150 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       12 | LC 102    |        150 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       13 | LC 201    |        150 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       14 | LC 202    |        150 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       15 | LC 301    |        150 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       16 | LC 302    |        150 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       17 | IC 01     |        110 | SOM IRCC Building                                |
+|       18 | IC 02     |        110 | SOM IRCC Building                                |
+|       19 | IC 03     |        110 | SOM IRCC Building                                |
+|       20 | LT 001    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       21 | LT 002    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       22 | LT 003    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       23 | LT 004    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       24 | LT 005    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       25 | LT 006    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       26 | LT 101    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       27 | LT 102    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       28 | LT 103    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       29 | LT 104    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       30 | LT 105    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       31 | LT 106    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       32 | LT 201    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       33 | LT 202    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       34 | LT 203    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+|       35 | LT 204    |         60 | Opp. KReSIT Bldg., Between Physics &MEMSDept.    |
+
+| 36   | LT 205   |   60 | 37 LT 38 LT 39 LT 40 LT 41 LT 42 LT                |
+|------|----------|------|----------------------------------------------------|
+|      | 206      |   60 | 37 LT 38 LT 39 LT 40 LT 41 LT 42 LT                |
+|      | 301      |   60 | 37 LT 38 LT 39 LT 40 LT 41 LT 42 LT                |
+|      | 302      |   60 | 37 LT 38 LT 39 LT 40 LT 41 LT 42 LT                |
+|      | 303      |   60 | 37 LT 38 LT 39 LT 40 LT 41 LT 42 LT                |
+|      | 304      |   60 | 37 LT 38 LT 39 LT 40 LT 41 LT 42 LT                |
+|      | 305      |   60 | 37 LT 38 LT 39 LT 40 LT 41 LT 42 LT                |
+| 43   | LT 306   |   60 | 37 LT 38 LT 39 LT 40 LT 41 LT 42 LT                |
+| 44   | ESE 102  |   84 | Energy Science and Engineering department building |
+| 45   | ESE 103  |   80 | Energy Science and Engineering department building |
+| 46   | ESE 104  |   80 | Energy Science and Engineering department building |
+| 47   | ESE 105  |   84 | Energy Science and Engineering department building |
+| 48   | ESE 106  |   98 | Energy Science and Engineering department building |
+| 49   | ESE 109  |   84 | Energy Science and Engineering department building |
+| 50   | ESE 110  |   80 | Energy Science and Engineering department building |
+| 51   | ESE 111  |   80 | Energy Science and Engineering department building |
+| 52   | ESE 112  |   84 | Energy Science and Engineering department building |
+| 53   | ESE 113  |   98 | Energy Science and Engineering department building |

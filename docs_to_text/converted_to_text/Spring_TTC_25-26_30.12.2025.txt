@@ -1,0 +1,475 @@
+\_
+
+d
+
+e
+
+u
+
+t
+
+r
+
+i
+
+m
+
+p
+
+a
+
+g
+
+2
+
+3
+
+5
+
+4
+
+-
+
+1
+
+## INDIAN INSTITUTE OF TECHNOLOGY BOMBAY ACADEMIC OFFICE
+
+## No.Acad/UG/ITT/Spring/2025-26                                                 Date: 30th December, 2025
+
+## Sub: Revised Spring   Semester timetable for UG &amp; PG common courses &amp; General Slot Pattern for all other UG/PG Courses.
+
+Enclosed please find herewith Spring Semester 2025-26 timetable for classes, tutorials and labs for UG &amp; PG common courses &amp; General Slot Pattern for all other UG/PG Courses.
+
+The 1 st year students are divided into four divisions: D1, D2, D3, D4. Divisions D1 &amp; D3 will have lectures in the afternoon and labs in the forenoon. Divisions D2 &amp; D4 will have lectures in the forenoon and labs in the afternoon.
+
+It   is   also   noted   that   IInd   year   B.Tech./   Dual   Degree   /   4Yr.   B.S   students   take   courses   from   other departments. Concerned TTCs are requested to co-ordinate and help come up with a clash free timetable.
+
+PS: The timetable revised for PH 110 course clubbed  D1 and D2 in slot 9, accordingly the lab slot of PH 117 has been changed for P8 to L3 and for P9 to L2.  PH 111 first half semester course adopted for 2 nd year Curriculum of Aerospace Engineering Department.
+
+<!-- image -->
+
+Dy. Registrar (Academic)
+
+To, All Dept. Time Table Coordinators All Heads of Departments/Centers/Schools Institute Time Table Coordinator
+
+\_
+
+d
+
+e
+
+u
+
+t
+
+r
+
+i
+
+m
+
+p
+
+a
+
+g
+
+2
+
+3
+
+5
+
+4
+
+-
+
+## Time Table for Spring Semester - 2025-26
+
+## GENERAL SLOT PATTERN for UG/PG Courses
+
+| Time/ Day   | 08.30 am to 09.25 am   | 09.30 am to 10.25 am   | 10.35 am to 11.30 am   | 11.35 am to 12.30 pm   | 02.00 pm to 03.25 pm   | 03.30 to 04.55         | pm pm                  |     | 05.30 pm to 06.55 pm   | 07.00 pm to 08.25 pm   |
+|-------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|-----|------------------------|------------------------|
+| 1A          | 2A                     | 3A                     | 4A                     | L u n c                | 8A                     | 9A                     | B r e a                | 12A | 13A                    | Mon                    |
+|             |                        |                        |                        | h                      | k --------L1--------   | k --------L1--------   | k --------L1--------   |     |                        |                        |
+| Tue 4B      | 1B                     | 2B                     | 3B                     | R e c e                | 10A                    | 0 5 11A                | .                      | 14A |                        | 15A                    |
+|             |                        |                        |                        | s                      | --------L2--------     | --------L2--------     | --------L2--------     |     |                        |                        |
+| Wed 7A      | 09.30 am to 10.55 am   | 09.30 am to 10.55 am   | 11.05 am to 12.30      | s 1 pm                 | 2-3 pm                 | 3-4 pm                 | 4-5 pm                 | 0   | XC                     | XD                     |
+|             |                        | 5A                     | 6A                     | 2 .                    | X1                     | X2                     | p m X3                 |     |                        |                        |
+|             | --------L5--------     | --------L5--------     | --------L5--------     | --------L5--------     | 3 0 --------LX-------- | 3 0 --------LX-------- | 3 0 --------LX-------- |     |                        |                        |
+| Thu 3C      | 4C                     | 1C                     | 2C                     |                        | 8B                     | 9B                     | t o                    | 12B | 13B                    | p m t                  |
+|             |                        |                        |                        | o                      | --------L3--------     | --------L3--------     | --------L3--------     |     |                        |                        |
+| Fri         | 09.30                  | am to 10.55 am         | 11.05 am to            | 0 1 12.30 pm           | 10B                    | 11B                    | 5                      | . 2 | 14B 15B                | .                      |
+| 7B          |                        | 5B                     | 6B                     | 5                      | 5 p --------L4-------- | 5 p --------L4-------- | p                      |     |                        |                        |
+
+## NOTE :
+
+1. As far as possible Wednesday afternoon to be kept free in the Timetable.
+2. UG HASMED courses will run in Slot 3.
+3. PG Institute Elective courses will run in Slot 6.
+4. Second year minor courses &amp; Backlog courses will run in slot 5.
+
+\_
+
+d
+
+e
+
+u
+
+t
+
+r
+
+i
+
+m
+
+p
+
+a
+
+g
+
+2
+
+3
+
+5
+
+4
+
+-
+
+## Time Table for Spring Semester : 2025-26 I Year B.Tech. / DD / 4 Yr. B.S.
+
+| Course No.   | Div   | Departments                  | Lecture   | Lecture   | Tutorial   | Tutorial                                   |
+|--------------|-------|------------------------------|-----------|-----------|------------|--------------------------------------------|
+| Course No.   | Div   | Departments                  | Slot      | Venue     | Slot       | Venue                                      |
+| MA110        | D1    | EN, ES, GP, ME(324)          | 8A,8B     | LA 201    | X1         | LT 306,305,304,206,205,204,106,105,104     |
+| MA110        | D2    | CS, EC, MM(345)              | 1A,1B,1C  | LA 201    | X2         | LT 306,305,304,206,205,204,106,105,104     |
+| MA110        | D3    | AE, CE, EP, IE (315)         | 11A,11B   | LA 202    | X3         | LT 306,305,304,206,205,204,106,105,104     |
+| MA110        | D4    | CL, EE, MA(344) +2yr CH (28) | 2A,2B,2C  | LA 202    | X1         | LT 006,005,004,303,302,301,203,202,201,103 |
+| PH 110       | D1    | CH, EN, GP (102)             | 9A,9B     | LA 202    | X2         | LT 006,005,004,103                         |
+| PH 110       | D2    | EC, MM(146)                  | 9A,9B     | LA 202    | X1         | LT 102,101,003,002                         |
+| PH 110       | D3    | EP (58)                      | 8A,8B     | LA 202    | X2         | LT 302,301,203,202                         |
+| PH 110       | D4    | EE, CL, MA(344)              | 1A,1B,1C  | LA 202    | X3         | LT 303,302,301,203,202,201,006,005,004     |
+| CS 101       | D1    | CH, EN,ES, GP, ME (351)      | 10A,10B   | LA 201    |            |                                            |
+| CS 101       | D3    | AE, CE, EP, IE (315)         | 9A,9B     | LA 201    |            |                                            |
+| BB 101       | D2    | CS (199)                     | 6A,6B     | LA 201    | 3A         | LT 306,305,304,206,205,204                 |
+| BB 101       | D4    | -                            |           | -         |            | -                                          |
+| HS 110       | S1    | CH, EN,ES, GP, ME, CS, EC,MM | 3B,5A     | LA 201    |            |                                            |
+| HS 110       | S2    | CH, EN,ES, GP, ME, CS, EC,MM | X3,3C     | LA 201    |            |                                            |
+| HS 111       | S1    | CH, EN,ES, GP, ME, CS, EC,MM | 3B,5A     | LC 302    |            |                                            |
+| HS 111       | S2    | CH, EN,ES, GP, ME, CS, EC,MM | X3,3C     | LC 302    |            |                                            |
+| HS 316       | S1    | CH, EN,ES, GP, ME, CS, EC,MM | 3B,5A     | IC 1      |            |                                            |
+| HS 316       | S2    | CH, EN,ES, GP, ME, CS, EC,MM | X3,3C     | IC 1      |            |                                            |
+| SOM101       | S1    | CH, EN,ES, GP, ME, CS, EC,MM | 3B,5A     | LC 301    |            |                                            |
+| SOM101       | S2    | CH, EN,ES, GP, ME, CS, EC,MM | X3,3C     | LC 301    |            |                                            |
+| DE 109       | S1    | CH, EN,ES, GP, ME, CS, EC,MM | 3B,5A     | LH 302    |            |                                            |
+| DE 109       | S2    | CH, EN,ES, GP, ME, CS, EC,MM | X3,3C     | LH 302    |            |                                            |
+| ENT101       | S1    | CH, EN,ES, GP, ME, CS, EC,MM | 3B,5A     | LH 301    |            |                                            |
+
+HASMED-S1
+
+3B - Tuesday - 11.35 am to 12:30 pm; 5A - Wednesday - 9:30 am to 10.55 am
+
+HASMED-S2
+
+X3 - Wednesday- 4 pm to 4:55 PM; *3C- Thursday - 08.00 am to 09.25 am
+
+## Department combinations
+
+| Division 1                          | Division 2                      | Division 3                    | Division 4                  |
+|-------------------------------------|---------------------------------|-------------------------------|-----------------------------|
+| CH - Chemistry (35)                 | CS - Computer Sc. &Engg.(199)   | AE - Aerospace Engg. (72)     | CL - Chemical Engg. (124)   |
+| EN - - Energy Sc. &Engg. (48)       | EC - Economics (40)             | CE - Civil Engg. (146)        | EE - Electrical Engg. (202) |
+| ES - Centre for Env.Sc.& Engg. (45) | MM - Met. Engg. &Mat. Sc. (106) | EP - Engineering Physics (58) | MA - Mathematics (18)       |
+| GP - Geophysics (27)                |                                 | IE - IE &OR(39)               |                             |
+| ME - Mechanical Engg. (204)         |                                 |                               |                             |
+
+\_
+
+d
+
+e
+
+u
+
+t
+
+r
+
+i
+
+m
+
+p
+
+a
+
+g
+
+2
+
+3
+
+5
+
+4
+
+-
+
+## Time Table for Spring Semester - 2025-26
+
+| Common Lab Courses for the First Year   | Common Lab Courses for the First Year   | Common Lab Courses for the First Year   | Common Lab Courses for the First Year   | Common Lab Courses for the First Year   | Common Lab Courses for the First Year   | Common Lab Courses for the First Year   |
+|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|
+| Course                                  | Div./Lab                                | Practical                               | Lecture                                 | Lecture                                 | Lab                                     | Lab                                     |
+|                                         | Group                                   | Batch                                   | Slot                                    | Venue                                   | Slot                                    | Venue                                   |
+| CH                                      | D3                                      | P13                                     |                                         |                                         | 4B,1B,2B                                | Chemistry Lab                           |
+| CH                                      | D3                                      | P14                                     |                                         |                                         | 5B,6B                                   | Chemistry Lab                           |
+| CH                                      | D3                                      | P15                                     |                                         |                                         | 1A,2A,3A                                | Chemistry Lab                           |
+| CH                                      | D3                                      | P16                                     |                                         |                                         | 4C,1C,2C                                | Chemistry Lab                           |
+| CH                                      | D4                                      | P19                                     |                                         |                                         | L2                                      | Chemistry Lab                           |
+| CH                                      | D4                                      | P20                                     |                                         |                                         | L4                                      | Chemistry Lab                           |
+| CH                                      | D4                                      | P21                                     |                                         |                                         | L1                                      | Chemistry Lab                           |
+| CH                                      | D4                                      | P22                                     |                                         |                                         | L3                                      | Chemistry Lab                           |
+|                                         | D1                                      | P1                                      |                                         |                                         | 1A,2A,3A                                | Physics Lab                             |
+|                                         | D1                                      | P2                                      |                                         |                                         | 4B,1B,2B                                | Physics Lab                             |
+|                                         | D1                                      | P3                                      |                                         |                                         | 4C,1C,2C                                | Physics Lab                             |
+|                                         | D1                                      | P4                                      |                                         |                                         | 5B,6B                                   | Physics Lab                             |
+|                                         | D2                                      | P7                                      |                                         |                                         | L1                                      | Physics Lab                             |
+|                                         | D2                                      | P8                                      |                                         |                                         | L3                                      | Physics Lab                             |
+|                                         | D2                                      | P9                                      |                                         |                                         | L2                                      | Physics Lab                             |
+|                                         | D2                                      | P10                                     |                                         |                                         | L4                                      | Physics Lab                             |
+|                                         | D3                                      | P13                                     | 3B, 6A                                  | LA 202                                  | 1A,2A,3A                                | MS Lab                                  |
+|                                         | D3                                      | P14                                     | 3B, 6A                                  | LA 202                                  | 4C,1C,2C                                | MS Lab                                  |
+|                                         | D3                                      | P15                                     | 3B, 6A                                  | LA 202                                  | 4B,1B,2B                                | MS Lab                                  |
+|                                         | D3                                      | P16                                     | 3B, 6A                                  | LA 202                                  | 5B,6B                                   | MS Lab                                  |
+|                                         | D4                                      | P19                                     | 3A, 6B                                  | LA 202                                  |                                         | MS Lab                                  |
+|                                         | D4                                      | P20                                     | 3A, 6B                                  | LA 202                                  | L1,L3                                   | MS Lab                                  |
+|                                         | D4                                      | P21                                     | 3A, 6B                                  | LA 202                                  |                                         | MS Lab                                  |
+|                                         | D4                                      | P22                                     | 3A, 6B                                  | LA 202                                  | L2,L4                                   | MS Lab                                  |
+|                                         | D1                                      | P1                                      |                                         |                                         | 4C,1C                                   | CS Lab                                  |
+|                                         | D1                                      | P2                                      |                                         |                                         | 5B,6B                                   | CS Lab                                  |
+|                                         | D1                                      | P3                                      |                                         |                                         | 2A,3A                                   | CS Lab                                  |
+|                                         | D1                                      | P4                                      |                                         |                                         | 1B,2B                                   | CS Lab                                  |
+|                                         | D3                                      | P13                                     |                                         |                                         | 5B,6B                                   | CS Lab                                  |
+|                                         | D3                                      | P14                                     |                                         |                                         | 1B,2B                                   | CS Lab                                  |
+|                                         | D3                                      | P15                                     |                                         |                                         | 4C,1C                                   | CS Lab                                  |
+|                                         | D3                                      | P16                                     |                                         |                                         | 2A,3A                                   | CS Lab                                  |
+
+## Note :
+
+1. The 1st year students have been divided into 16 batches (P1 to P4; P7 to P10, P13 to P16, P19 to P22). Students should look up their roll number to find out which batch they are in and attend practicals accordingly.
+2. L1 : Lab timings Monday 2.00 pm to 5.00 pm
+3. L2 : Lab timings Tuesday 2.00 pm to 5.00 pm
+4. L3 : Lab timings Thursday 2.00 pm to 5.00 pm
+5. L4 : Lab timings Friday 2.00 pm to 5.00 pm
+
+\_
+
+d
+
+e
+
+u
+
+t
+
+r
+
+i
+
+m
+
+p
+
+a
+
+g
+
+2
+
+3
+
+5
+
+4
+
+-
+
+## Time Table for Spring Semester - 2025-26
+
+## Departmental Introductory Course (DIC)
+
+| Course   | Department      | Section   | Lecture   | Lecture   | Tutorial   | Tutorial    |
+|----------|-----------------|-----------|-----------|-----------|------------|-------------|
+| No.      |                 |           | Slot      | Venue     | Slot       | Venue       |
+| AE 152   | Aerospace Engg  | -         | 10A, 10B  | LC 202    |            |             |
+| CL 102   | Chemical Engg   | S1        | 4A,4B,4C  | LH 302    |            |             |
+| CL 102   | Chemical Engg   | S2        | 4A,4B,4C  | LC 302    |            |             |
+| CE 102   | Civil Engg      | S1        | 10A, 10B  | IC1       | 4A         | CE 208      |
+| CE 102   | Civil Engg      | S2        | 10A, 10B  | IC2       | 4A         | CE 209      |
+| CE 102   | Civil Engg      | S3        | 10A, 10B  | IC3       | 4A         | CE 212      |
+| CS 108   | Comp. Sc. &Engg | -         | 5B        | LH 301    |            |             |
+| CS 108   | Comp. Sc. &Engg | -         | 14B, 15B  | CS Lab    |            |             |
+| EE 114   | Electrical Engg |           | 4A,4B,4C  | LA 201    |            |             |
+| MA114    | Mathematics     |           | 4A,4B,4C  | LT 001    |            |             |
+| ME104    | Mechanical Engg | S1        | 11A,11B   | LC 301    |            |             |
+| ME104    | Mechanical Engg | S2        | 11A,11B   | LC 302    |            |             |
+| MM105    | MEMS            |           | 4A,4B,4C  | IC1       | X1         | ESE 102,103 |
+| CH 110   | Chemistry       |           | 11A,11B   | LT 305    |            |             |
+| EC 101   | Economics       |           | 4A,4B,4C  | LT 305    |            |             |
+| ES 204   | CESE            |           | 11A,11B   | LT 306    |            |             |
+| IE 102   | IEOR            |           | 10A, 10B  | LT 306    |            |             |
+
+\_
+
+d
+
+e
+
+u
+
+t
+
+r
+
+i
+
+m
+
+p
+
+a
+
+g
+
+2
+
+3
+
+5
+
+4
+
+-
+
+6
+
+## Time Table for Spring Semester - 2025-26
+
+## Design Thinking Laboratory (DE 250): Second year undergraduate batch
+
+DE 250 is a compulsory laboratory for all second year UG students (except BS Mathematics). Concerned departments are divided into four sections as given below:
+
+| Group number   | Departments   |   Strength |
+|----------------|---------------|------------|
+| S1             | CL+ME         |        329 |
+| S2             | AE+EN+CH+CS   |        354 |
+| S3             | CE+MM+IE      |        293 |
+| S4             | EE+EP+ES+EC   |        337 |
+
+Each section is divided into sub-groups A and B. Students of different departments in a single section will be mixed and divided into sub-groups with separate group numbers. The slot wise timetable for each group is given below. Departments are expected to not schedule core labs and courses in both slots corresponding to the relevant section slot. All labs will be conducted in a design thinking studio.
+
+| Course No.   | Sections   | Lab     | Lab                   | Lab         |
+|--------------|------------|---------|-----------------------|-------------|
+| Course No.   | Sections   | Slot    | Day &Time             | Department  |
+| DE 250       | G1         | L1      | Monday 2:00-4:55 PM   | CL+ME       |
+| DE 250       | G2         | 12A+13A | Monday 5:30-8:25 PM   | CE+MM+IE    |
+| DE 250       | G3         | L2      | Tuesday 2:00-4:55 PM  | AE+EN+CH+CS |
+| DE 250       | G4         | 14A+15A | Tuesday 5:30-8:25 PM  | EE+EP+ES+EC |
+| DE 250       | G5         | L3      | Thursday 2:00-4:55 PM | CL+ME       |
+| DE 250       | G6         | 12B+13B | Thursday 5:30-8:25 PM | CE+MM+IE    |
+| DE 250       | G7         | L4      | Friday 2:00-4:55 PM   | AE+EN+CS    |
+| DE 250       | G8         | 14B+15B | Friday 5:30-8:25 PM   | EE+EP+ES+EC |
+
+\_
+
+d
+
+e
+
+u
+
+t
+
+r
+
+i
+
+m
+
+p
+
+a
+
+g
+
+2
+
+3
+
+5
+
+4
+
+-
+
+7
+
+\_
+
+d
+
+e
+
+u
+
+t
+
+r
+
+i
+
+m
+
+a
+
+c
+
+h
+
+n
+
+p
+
+2
+
+3
+
+5
+
+4
+
+=
+
+[
+
+]
+
+## Time Table for Spring Semester - 2025-26
+
+## Slots for Common Courses (2 nd  Yr B.Tech / DD / 4 Yr B.S. + PG)
+
+| Course No.                   |                                           | Lecture   | Lecture   | Tutorial   | Tutorial   |
+|------------------------------|-------------------------------------------|-----------|-----------|------------|------------|
+|                              | Div/Dept.                                 | Slot      | Venue     | Slot       | Venue      |
+| ES 250 ( First Half ) HS 250 | 2 nd yr. MA(15), MM(111)                  |           |           |            |            |
+| MA110                        | 2 nd yr. CH (28)                          | 2A,2B,2C  | LA 202    | X1         | LT 103     |
+| PH 111 ( First Half )        | 2 nd yr. AE (80)                          | 2A,2B,2C  | TBA       | X3         | LT 103     |
+| UG HASMED                    |                                           | 3A,3B,3C  |           |            |            |
+| Minor course                 | 2 nd yr. + 3 rd yr + 4 th yr. UG students | 5A,5B     | TBA       | XD         | TBA        |
+| Backlog Courses              |                                           | 5A, 5B    | TBA       | XD         | TBA        |
+| PG Inst. electives           |                                           | 6A,6B     | TBA       |            |            |
