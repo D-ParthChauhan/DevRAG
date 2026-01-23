@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-core
+langchain-google-genai
+chromadb
+sentence-transformers
+rank_bm25
+# Optional: Install if you face import issues with 'EnsembleRetriever'
+# langchain_classic
